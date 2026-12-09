@@ -1,16 +1,17 @@
-Hi, I'm Amran Hossen 👋
 
-Full Stack Web Developer | Building Modern Web & Mobile Applications
+# Hi, I'm Amran Hossen 👋
+
+### Full Stack Web Developer | Building Modern Web & Mobile Applications
 
 I build modern, responsive, and scalable digital products with a focus on clean UI, practical functionality, and great user experiences.
 
 I enjoy turning ideas into real-world applications using modern web and mobile technologies.
 
-🌐 Portfolio: "amran-portfolio.vercel.app" (https://amran-portfolio.vercel.app)
+🌐 **Portfolio:** [amran-portfolio.vercel.app](https://amran-portfolio.vercel.app)
 
 ---
 
-👨‍💻 About Me
+## 👨‍💻 About Me
 
 - 🔭 Currently building web and mobile applications.
 - 💻 Focused on Next.js, React, and modern full-stack development.
@@ -21,10 +22,9 @@ I enjoy turning ideas into real-world applications using modern web and mobile t
 
 ---
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-Frontend
-
+### Frontend
 - JavaScript
 - React.js
 - Next.js
@@ -32,30 +32,27 @@ Frontend
 - Redux
 - shadcn/ui
 
-Backend & Database
-
+### Backend & Database
 - Supabase
 - PHP
 - Laravel (Learning)
 - SQLite
 
-Mobile Development
-
+### Mobile Development
 - React Native
 - Expo
 - Expo SQLite
 
-Tools
-
+### Tools
 - Git & GitHub
 - VS Code
 - Figma
 
 ---
 
-🚀 Featured Projects
+## 🚀 Featured Projects
 
-1. Bajarly – Multi-Vendor Marketplace
+### 1. Bajarly – Multi-Vendor Marketplace
 
 A multi-vendor e-commerce platform designed for the Bangladesh market, connecting local sellers and customers.
 
@@ -64,11 +61,11 @@ A multi-vendor e-commerce platform designed for the Bangladesh market, connectin
 - Seller-focused platform
 - Responsive mobile-first design
 
-Tech: Next.js, Supabase, Tailwind CSS
+**Tech:** Next.js, Supabase, Tailwind CSS
 
-🔗 "Live Website" (https://bajarly.com) · "Portfolio Project" (https://amran-portfolio.vercel.app/project)
+🔗 [Live Website](https://bajarly.com) · [Portfolio Project](https://amran-portfolio.vercel.app/project)
 
-2. FundFlow – Personal Finance Management App
+### 2. FundFlow – Personal Finance Management App
 
 An offline-first mobile application for managing personal funds, transactions, expenses, loans, and repayments.
 
@@ -77,11 +74,11 @@ An offline-first mobile application for managing personal funds, transactions, e
 - Expense tracking
 - Loan and repayment tracking
 
-Tech: Expo, React Native, SQLite
+**Tech:** Expo, React Native, SQLite
 
-🔗 "GitHub Repository" (https://github.com/amranwebdev1/FundFlow)
+🔗 [GitHub Repository](https://github.com/amranwebdev1/FundFlow)
 
-3. OikkoFlow – Community Fund Management
+### 3. OikkoFlow – Community Fund Management
 
 An ongoing project focused on simplifying community and society fund management.
 
@@ -90,25 +87,25 @@ An ongoing project focused on simplifying community and society fund management.
 - Event-based collections
 - Cash and non-cash contributions
 
-Tech: Expo, React Native, Laravel (Development)
+**Tech:** Expo, React Native, Laravel (Development)
 
 ---
 
-📊 GitHub
+## 📊 GitHub
 
-""GitHub Profile" (https://img.shields.io/badge/GitHub-amranwebdev1-181717?style=for-the-badge&logo=github)" (https://github.com/amranwebdev1)
-
----
-
-🌐 Connect With Me
-
-- Portfolio: https://amran-portfolio.vercel.app
-- GitHub: https://github.com/amranwebdev1
+[![GitHub Profile](https://img.shields.io/badge/GitHub-amranwebdev1-181717?style=for-the-badge&logo=github)](https://github.com/amranwebdev1)
 
 ---
 
-💡 My Goal
+## 🌐 Connect With Me
+
+- **Portfolio:** https://amran-portfolio.vercel.app
+- **GitHub:** https://github.com/amranwebdev1
+
+---
+
+## 💡 My Goal
 
 To build useful, reliable, and scalable digital products that solve real-world problems.
 
-Let's build something meaningful together! 🚀
+**Let's build something meaningful together!** 🚀
