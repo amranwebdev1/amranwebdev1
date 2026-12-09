@@ -1,84 +1,114 @@
-<!-- Header Banner Image -->
-![Md. Amran Banner](./20250513_231323.jpg) <!-- Replace with your own banner URL -->
+Hi, I'm Amran Hossen 👋
+
+Full Stack Web Developer | Building Modern Web & Mobile Applications
+
+I build modern, responsive, and scalable digital products with a focus on clean UI, practical functionality, and great user experiences.
+
+I enjoy turning ideas into real-world applications using modern web and mobile technologies.
+
+🌐 Portfolio: "amran-portfolio.vercel.app" (https://amran-portfolio.vercel.app)
 
 ---
 
-# 👋 Hi, I’m Md. Amran
+👨‍💻 About Me
 
-### 🧑‍💻 About Me
-
-I’m a self-taught **Web Developer** from **Bangladesh 🇧🇩**, passionate about building clean, responsive, and interactive websites.
-
-💡 I specialize in:
-- 🧱 **Frontend**: HTML5, CSS3, Bootstrap, JavaScript, DOM
-- 🛠️ **Backend**: PHP
-- 📦 **Tools**: Git, GitHub, Termux, Local PHP Server
-
-🎯 Currently learning **OOP in JavaScript** and exploring **WordPress Development**.
+- 🔭 Currently building web and mobile applications.
+- 💻 Focused on Next.js, React, and modern full-stack development.
+- 📱 Exploring mobile app development with Expo and React Native.
+- 🗄️ Experienced with Supabase and local SQLite databases.
+- 🌱 Currently learning Laravel and backend development.
+- 🎯 Interested in building scalable products and solving real-world problems.
 
 ---
 
-## 📊 Most Used Languages
+🛠️ Tech Stack
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=amranwebdev1&layout=compact&theme=default)
+Frontend
 
----
+- JavaScript
+- React.js
+- Next.js
+- Tailwind CSS
+- Redux
+- shadcn/ui
 
-## 🚀 My Projects
+Backend & Database
 
-| Project Name                  | Description                              |
-|------------------------------|------------------------------------------|
-| Personal Business Calculator | A simple calculator for business needs   |
-| Portfolio Website            | My personal portfolio to showcase my work |
-| Login System (PHP)           | Basic login/logout with session handling |
+- Supabase
+- PHP
+- Laravel (Learning)
+- SQLite
 
-🔗 View all projects at: [amranwebdev1.github.io](https://amranwebdev1.github.io)
+Mobile Development
 
----
+- React Native
+- Expo
+- Expo SQLite
 
-## 🛠 Skills & Technologies
+Tools
 
-- ✅ HTML5, CSS3  
-- ✅ JavaScript & DOM  
-- ✅ Bootstrap  
-- ✅ PHP  
-- ✅ Git & GitHub  
-- ✅ Termux (for local server & scripting)
-
----
-
-## 📫 Contact Me
-
-- 📧 Email: amraanhossen@gmail.com
-
-- 💼 LinkedIn: *(https://www.linkedin.com/in/md-amran-hossen-a93a672a3?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)*
+- Git & GitHub
+- VS Code
+- Figma
 
 ---
 
-## 📸 Screenshots (Optional)
+🚀 Featured Projects
 
-<!-- Include screenshots of your project here -->
-<!-- ![screenshot](images/screenshot.png) -->
+1. Bajarly – Multi-Vendor Marketplace
+
+A multi-vendor e-commerce platform designed for the Bangladesh market, connecting local sellers and customers.
+
+- Multi-vendor shop management
+- Product listings and shopping experience
+- Seller-focused platform
+- Responsive mobile-first design
+
+Tech: Next.js, Supabase, Tailwind CSS
+
+🔗 "Live Website" (https://bajarly.com) · "Portfolio Project" (https://amran-portfolio.vercel.app/project)
+
+2. FundFlow – Personal Finance Management App
+
+An offline-first mobile application for managing personal funds, transactions, expenses, loans, and repayments.
+
+- Local data storage with SQLite
+- Fund and transaction management
+- Expense tracking
+- Loan and repayment tracking
+
+Tech: Expo, React Native, SQLite
+
+🔗 "GitHub Repository" (https://github.com/amranwebdev1/FundFlow)
+
+3. OikkoFlow – Community Fund Management
+
+An ongoing project focused on simplifying community and society fund management.
+
+- Member management
+- Monthly and yearly fee tracking
+- Event-based collections
+- Cash and non-cash contributions
+
+Tech: Expo, React Native, Laravel (Development)
 
 ---
 
-## 📄 License
+📊 GitHub
 
-This project is licensed under the **MIT License** – feel free to use and modify!
+""GitHub Profile" (https://img.shields.io/badge/GitHub-amranwebdev1-181717?style=for-the-badge&logo=github)" (https://github.com/amranwebdev1)
 
 ---
 
-<!--
-**amranwebdev1/amranwebdev1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌐 Connect With Me
 
-Here are some ideas to get you started:
+- Portfolio: https://amran-portfolio.vercel.app
+- GitHub: https://github.com/amranwebdev1
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+💡 My Goal
+
+To build useful, reliable, and scalable digital products that solve real-world problems.
+
+Let's build something meaningful together! 🚀
